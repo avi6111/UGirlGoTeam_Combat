@@ -1,0 +1,33 @@
+{
+  "name": "game",
+  "version": "1.0.0",
+  "description": "执象回合制战斗系统",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "creator": {
+    "version": "3.6.3"
+  },
+  "dependencies": {
+    "crypto-es": "^1.2.7",
+    "three": "^0.160.1",
+    "vue": "^3.4.27",
+    "pinia": "^2.0.28"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "@types/three": "^0.160.0",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "vue-tsc": "^2.0.19"
+  },
+  "uuid": "c30b28da-749e-479b-bcb6-cecd8d7be9e3",
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}
